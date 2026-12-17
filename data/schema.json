@@ -1,0 +1,58 @@
+{
+  "repo": "twitter-twemoji-usage-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "emoji_map_1791.parquet",
+      "rows": 1791,
+      "bytes": 59696,
+      "columns": [
+        {
+          "column": "column00",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "category",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "shorts",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "unicode_alternates",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "keywords",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ucode_short",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ucode",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "aliases",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "alt_title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "aliases_ascii",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
